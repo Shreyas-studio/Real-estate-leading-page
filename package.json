@@ -1,0 +1,20 @@
+
+{
+  "name": "aurelia-residences",
+  "version": "1.0.0",
+  "description": "Premium luxury real estate landing page",
+  "main": "index.tsx",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "luxury",
+    "realestate",
+    "react",
+    "gemini",
+    "ai"
+  ],
+  "author": "Aurelia Group",
+  "license": "ISC"
+}
